@@ -14,6 +14,7 @@ Languages:
 - C
 - JavaScript
 - React
+- SQL
 
 Frameworks:
 - Django
