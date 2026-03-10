@@ -12,6 +12,8 @@ Languages:
 - Python
 - Java
 - C
+- JavaScript
+- React
 
 Frameworks:
 - Django
@@ -44,7 +46,7 @@ Django full-stack web app for managing and tracking student certifications.
 
 ---
 
-## 🔗 Links
+##  Links
 
-GitHub: https://github.com/abhiramch018  
+  
 LinkedIn: https://www.linkedin.com/in/abhiram-ch-40b545386/
